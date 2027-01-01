@@ -104,7 +104,7 @@ Voice Bot is currently an evolving research and development project. Its archite
 
 ## Intellectual Property and Copyright
 
-© 2027 [Your Copyright Name]. All rights reserved.
+© 2027 Samhitha. All rights reserved.
 
 Voice Bot, including its original source code, documentation, research, designs, concepts and associated materials, is the intellectual property of its creator, unless otherwise stated.
 
