@@ -95,3 +95,7 @@ __pypackages__/
 .ropeproject
 tempCodeRunnerFile.py
 .pypirc
+
+# Local emotion recognition data and model
+emotion_module/dataset/
+emotion_module/emotion_model.pkl
